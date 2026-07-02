@@ -1,205 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" class="home"
+      data-title-en="Green Pharmaceutical — International quality. Egyptian price."
+      data-title-ar="جرين فارماسوتيكال — جودة عالمية. بسعر مصري.">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Green Pharmaceutical — International quality. Egyptian price.</title>
 <!--
-  THEME OPTION 2 — "DEEP GREEN HOUSE" · Green Pharmaceutical
-  Token plan:
-    Color (4 CI hues + tints/shades only):
-      --green   #005A31  house field          --green-deep #033D23 (green shaded w/ ink)
-      --green-tint #2E7B54 (Green Secret)     --green-pale #EAF1ED (plinths, Professional)
-      --inskin  #10251C  near-ink green       --ink #161616 · --white #FFFFFF · --orange #FF8C01 (jewel)
-    Type: Abril Fatface (display only) · Manrope = licensed-free EN stand-in for Diodrum (body/UI)
-          · IBM Plex Sans Arabic = stand-in for Diodrum Arabic (Arabic moments)
-    Signature: choose-your-line as full-screen stacked scroll-snap panels, dark -> light tints,
-               InSkin panel near-ink with a coming-soon glow.
-    Orange budget on this page: hero underline jewel · one Bestseller tag. Nothing else.
-    Logo: typographic wordmark stand-in — replace with the CI SVG lockup in the theme build.
+  THEME OPTION 2 — "DEEP GREEN HOUSE" · Green Pharmaceutical · Home
+  Signature: choose-your-line as full-screen stacked scroll-snap panels, dark -> light tints.
+  Orange budget on this page: hero underline jewel · one Bestseller tag. Nothing else.
+  Bilingual: ONE language visible at a time — i18n.js swaps data-en/data-ar (textContent).
+  Logo: typographic wordmark stand-in — replace with the CI SVG lockup in the theme build.
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    /* exact derivations: deep = green x 68% black · tint = green + 20% white · pale = green + 90% white · inskin = 25% green on ink */
-    --green:#005A31; --green-deep:#003D21; --green-tint:#337B5A; --green-pale:#E6EFEA;
-    --inskin:#10271D; --ink:#161616; --white:#FFFFFF; --orange:#FF8C01;
-    --body:'Manrope',sans-serif; --display:'Abril Fatface',serif; --ar:'IBM Plex Sans Arabic',sans-serif;
-    --pad:24px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-snap-type:y proximity;scroll-padding-top:0}
-  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-  body{font-family:var(--body);background:var(--green);color:var(--white);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-  img{max-width:100%;display:block}
-  a{color:inherit}
-  :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-  .on-light :focus-visible, .on-light:focus-visible{outline-color:var(--green)}
-  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 30px;
-       font:700 13px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;
-       border:none;cursor:pointer;border-radius:2px}
-  .btn-white{background:var(--white);color:var(--green)}
-  .btn-green{background:var(--green);color:var(--white)}
-  .btn-ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.5)}
-  .wrap{max-width:1100px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-
-  /* announcement */
-  .announce{background:var(--ink);color:var(--white);text-align:center;padding:10px 16px;
-            font-size:12px;font-weight:600;letter-spacing:.08em}
-  .announce .ar{font-family:var(--ar);font-weight:600;letter-spacing:0}
-
-  /* header */
-  header{background:var(--green);padding:18px 0}
-  .header-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
-  .wordmark{text-decoration:none;line-height:1.15}
-  .wordmark b{display:block;font:800 15px/1.1 var(--body);letter-spacing:.34em}
-  .wordmark span{display:block;font:600 8.5px/1.4 var(--body);letter-spacing:.315em;opacity:.85}
-  nav{display:flex;gap:4px}
-  nav a{font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;
-        padding:14px 10px;display:inline-flex;align-items:center;min-height:44px}
-
-  /* hero */
-  .hero{background:var(--green-deep);padding:64px 0 0;min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end}
-  .hero h1{font:400 clamp(44px,11.5vw,96px)/1.04 var(--display);letter-spacing:.005em;margin:20px 0 22px;text-wrap:balance}
-  .hero h1 .jewel{box-shadow:inset 0 -0.14em 0 0 var(--orange)}
-  .hero p{max-width:34ch;font-size:16.5px;opacity:.92;margin-bottom:28px}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-bottom:34px}
-  .hero-cta .quiet{font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;
-                   border-bottom:1px solid rgba(255,255,255,.45);padding:16px 0 6px;min-height:44px;display:inline-flex;align-items:flex-end}
-  .trust-row{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:11.5px;font-weight:700;letter-spacing:.1em;
-             text-transform:uppercase;opacity:.7;padding-bottom:34px}
-  .hero-figure{position:relative;margin:0 var(--pad) 40px auto;width:min(70%,340px);align-self:flex-end;
-               background:var(--green-pale);border-radius:2px;padding:20px;box-shadow:0 24px 40px rgba(0,0,0,.28)}
-  .hero-figure img{width:100%;mix-blend-mode:multiply}
-
-  /* G pattern divider — restrained accent band */
-  .g-band{overflow:hidden;height:84px;display:flex;align-items:center;background:var(--green);
-          font:400 110px/1 var(--display);color:rgba(255,255,255,.06);white-space:nowrap;user-select:none}
-
-  /* line selector — THE SIGNATURE */
-  .lines-intro{padding:56px 0 40px;text-align:left}
-  .lines-intro h2{font:400 clamp(34px,8.5vw,60px)/1.1 var(--display);margin-top:14px}
-  .lines-intro p{opacity:.85;max-width:38ch;margin-top:12px}
-  .panel{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;
-         padding:64px 0}
-  .panel .status{font-size:11px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;
-                 display:inline-block;padding:8px 0}
-  .panel h3{font:400 clamp(52px,15vw,120px)/1 var(--display);margin:10px 0 18px}
-  .panel .desc{max-width:36ch;font-size:16.5px;margin-bottom:30px}
-  .panel-foot{margin-top:auto}
-  .panel-normelan{background:var(--green)}
-  .panel-inskin{background:var(--inskin)}
-  .panel-inskin h3{text-shadow:0 0 34px rgba(255,255,255,.38),0 0 90px rgba(51,123,90,.65)}
-  .panel-greensecret{background:var(--green-tint)}
-  .panel-pro{background:var(--green-pale);color:var(--ink)}
-  .panel-pro .status{color:var(--green)}
-  .notify{display:flex;max-width:420px;border:1px solid rgba(255,255,255,.45);border-radius:2px;overflow:hidden}
-  .notify input{flex:1;min-width:0;background:transparent;border:none;color:var(--white);
-                font:500 14px/1 var(--body);padding:15px 16px;min-height:48px}
-  .notify input::placeholder{color:rgba(255,255,255,.55)}
-  .notify button{background:var(--white);color:var(--ink);border:none;cursor:pointer;
-                 font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:0 22px;min-height:48px}
-  .notify-done{font-size:14px;font-weight:600;margin-top:12px;display:none}
-  .panel-count{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;opacity:.5;margin-top:42px}
-
-  /* featured products */
-  .featured{background:var(--green);padding:72px 0 64px}
-  .featured h2{font:400 clamp(34px,8.5vw,56px)/1.1 var(--display);margin-top:14px}
-  .rail{display:flex;gap:16px;overflow-x:auto;padding:34px var(--pad) 8px;scrollbar-width:none;
-        margin:0 calc(var(--pad) * -1)}
-  .rail::-webkit-scrollbar{display:none}
-  .card{flex:0 0 236px;text-decoration:none}
-  .plinth{background:var(--green-pale);border-radius:2px;aspect-ratio:4/5;display:flex;align-items:center;
-          justify-content:center;padding:22px;position:relative}
-  .plinth img{max-height:100%;object-fit:contain;mix-blend-mode:multiply}
-  .tag{position:absolute;top:12px;left:12px;background:var(--orange);color:var(--ink);
-       font:800 10px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;border-radius:2px}
-  .card h4{font:600 15px/1.35 var(--body);margin:16px 0 4px}
-  .card .price{font:500 14px/1 var(--body);opacity:.8}
-  .featured-foot{margin-top:28px}
-
-  /* clinical band — ink interlude */
-  .clinical{background:var(--ink);padding:72px 0}
-  .clinical h2{font:400 clamp(30px,7.5vw,48px)/1.15 var(--display);margin:14px 0 40px;max-width:16ch}
-  .stat{padding:26px 0;border-top:1px solid rgba(255,255,255,.16)}
-  .stat b{font:400 clamp(40px,10vw,64px)/1 var(--display);display:block;margin-bottom:8px}
-  .stat span{font-size:14.5px;opacity:.82;display:block;max-width:34ch}
-  .clinical .note{font-size:12px;opacity:.55;margin-top:30px;max-width:44ch}
-
-  /* story — white interlude */
-  .story{background:var(--white);color:var(--ink);padding:76px 0}
-  .story .eyebrow{color:var(--green);opacity:1}
-  .story h2{font:400 clamp(32px,8vw,54px)/1.12 var(--display);color:var(--green);margin:16px 0 20px;max-width:14ch}
-  .story p{max-width:52ch;font-size:16.5px;color:var(--ink);margin-bottom:26px}
-  .story a.link{font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--green);
-                text-decoration:none;border-bottom:2px solid var(--green);padding:14px 0 6px;display:inline-flex;min-height:44px;align-items:flex-end}
-
-  /* footer */
-  footer{background:var(--ink);padding:64px 0 40px}
-  .foot-value{margin-bottom:44px}
-  .foot-value .en{font:400 clamp(26px,6.5vw,40px)/1.2 var(--display)}
-  .foot-value .ar{font-family:var(--ar);font-weight:600;font-size:20px;display:block;margin-top:10px;opacity:.85}
-  .foot-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px 24px;margin-bottom:48px}
-  .foot-cols h5{font:800 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;opacity:.55;margin-bottom:16px}
-  .foot-cols a{display:block;font-size:14.5px;text-decoration:none;padding:7px 0;opacity:.9}
-  .foot-base{border-top:1px solid rgba(255,255,255,.16);padding-top:26px;font-size:12px;opacity:.6;
-             display:flex;flex-wrap:wrap;gap:8px 24px}
-
-  @media (min-width:720px){
-    :root{--pad:48px}
-    .hero{flex-direction:row;align-items:flex-end;gap:40px;min-height:80svh}
-    .hero .hero-copy{flex:1;padding-bottom:56px}
-    .hero-figure{width:340px}
-    .panel h3{margin-bottom:24px}
-    .card{flex-basis:260px}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-    .stat{border-top:1px solid rgba(255,255,255,.16)}
-    .foot-cols{grid-template-columns:repeat(4,1fr)}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .panel-inskin h3{text-shadow:0 0 34px rgba(255,255,255,.38)}
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="house.css">
 </head>
 <body>
 
-<div class="announce">Cash on delivery across Egypt &nbsp;·&nbsp; <span class="ar" dir="rtl" lang="ar">الدفع عند الاستلام</span></div>
+<div class="announce" data-en="Cash on delivery across Egypt" data-ar="الدفع عند الاستلام في جميع أنحاء مصر">Cash on delivery across Egypt</div>
 
 <header>
   <div class="wrap header-row">
-    <!-- wordmark stand-in: replace with CI SVG lockup (white-on-green pairing) in theme build -->
-    <a class="wordmark" href="index.html" aria-label="Green Pharmaceutical — home">
+    <!-- wordmark stand-in: replace with the CI SVG lockup in the theme build (the logo never translates) -->
+    <a class="wordmark" href="index.html" aria-label="Green Pharmaceutical — home"
+       data-en-aria="Green Pharmaceutical — home" data-ar-aria="جرين فارماسوتيكال — الصفحة الرئيسية">
       <b>GREEN</b><span>PHARMACEUTICAL</span>
     </a>
-    <nav aria-label="Main">
-      <a href="#lines">Lines</a>
-      <a href="#story">Story</a>
-      <a href="#" aria-label="Cart, 0 items">Cart&nbsp;(0)</a>
-    </nav>
+    <div class="header-actions">
+      <button class="lang" id="langToggle" type="button" lang="ar" dir="rtl" aria-label="التبديل إلى العربية">عربي</button>
+      <a class="cart-link" href="cart.html" data-en="Cart (2)" data-ar="السلة (2)">Cart (2)</a>
+    </div>
   </div>
+  <nav class="nav-strip" aria-label="Main" data-en-aria="Main" data-ar-aria="التنقل الرئيسي">
+    <div class="wrap">
+      <a href="index.html" aria-current="page" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a>
+      <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+      <a href="line-inskin.html" data-en="InSkin" data-ar="إن سكين">InSkin</a>
+      <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+      <a href="professional.html" data-en="Professional" data-ar="بروفيشنال">Professional</a>
+      <a href="about.html" data-en="About" data-ar="قصتنا">About</a>
+      <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+    </div>
+  </nav>
 </header>
 
 <main>
   <!-- HERO — the thesis is the value proposition, verbatim -->
   <section class="hero">
     <div class="wrap hero-copy">
-      <p class="eyebrow">Green Pharmaceutical · Cairo</p>
-      <h1>International quality. <span class="jewel">Egyptian&nbsp;price.</span></h1>
-      <p>Pharmaceutical-grade skincare, formulated and made by an Egyptian pharma house. Four lines. One standard.</p>
+      <p class="eyebrow" data-en="Green Pharmaceutical · Cairo" data-ar="جرين فارماسوتيكال · القاهرة">Green Pharmaceutical · Cairo</p>
+      <h1><span data-en="International quality." data-ar="جودة عالمية.">International quality.</span>
+          <span class="jewel" data-en="Egyptian price." data-ar="بسعر مصري.">Egyptian price.</span></h1>
+      <p data-en="Pharmaceutical-grade skincare, formulated and made by an Egyptian pharma house. Four lines. One standard."
+         data-ar="عناية بالبشرة بمعايير دوائية، من تطوير وإنتاج دار أدوية مصرية. أربعة خطوط، ومعيار واحد.">Pharmaceutical-grade skincare, formulated and made by an Egyptian pharma house. Four lines. One standard.</p>
       <div class="hero-cta">
-        <a class="btn btn-white" href="line-normelan.html">Shop Normelan</a>
-        <a class="quiet" href="#lines">Meet the four lines</a>
+        <a class="btn btn-white" href="line-normelan.html" data-en="Shop Normelan" data-ar="تسوّقي نورميلان">Shop Normelan</a>
+        <a class="quiet" href="#lines" data-en="Meet the four lines" data-ar="تعرّفي على الخطوط الأربعة">Meet the four lines</a>
       </div>
       <div class="trust-row">
-        <span>Cash on delivery</span><span>Delivery across Egypt</span><span>Made by pharmacists</span>
+        <span data-en="Cash on delivery" data-ar="الدفع عند الاستلام">Cash on delivery</span>
+        <span data-en="Delivery across Egypt" data-ar="توصيل لجميع المحافظات">Delivery across Egypt</span>
+        <span data-en="Made by pharmacists" data-ar="من صنع صيادلة">Made by pharmacists</span>
       </div>
     </div>
     <figure class="hero-figure">
       <img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/wash.png"
-           alt="Normelan Whitening Wash Foam bottle" width="360" height="450">
+           alt="Normelan Whitening Wash Foam bottle" width="360" height="450"
+           data-en-alt="Normelan Whitening Wash Foam bottle" data-ar-alt="زجاجة غسول فوم نورميلان للتبييض">
     </figure>
   </section>
 
@@ -207,54 +78,64 @@
   <div class="g-band" aria-hidden="true">G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G</div>
 
   <!-- SIGNATURE — choose your line as full-screen stacked panels -->
-  <section id="lines" aria-label="Choose your line">
+  <section id="lines" aria-label="Choose your line" data-en-aria="Choose your line" data-ar-aria="اختاري خطّك">
     <div class="wrap lines-intro">
-      <p class="eyebrow">The house</p>
-      <h2>Choose your line.</h2>
-      <p>One pharma house, four purposes. Swipe through the lines of Green Pharmaceutical.</p>
+      <p class="eyebrow" data-en="The house" data-ar="الدار">The house</p>
+      <h2 data-en="Choose your line." data-ar="اختاري خطّك.">Choose your line.</h2>
+      <p data-en="One pharma house, four purposes. Swipe through the lines of Green Pharmaceutical."
+         data-ar="دار أدوية واحدة، وأربعة أغراض. تصفّحي خطوط جرين فارماسوتيكال.">One pharma house, four purposes. Swipe through the lines of Green Pharmaceutical.</p>
     </div>
 
     <article class="panel panel-normelan">
       <div class="wrap">
-        <span class="status">Live now</span>
-        <h3>Normelan</h3>
-        <p class="desc">The everyday line. Brightening, hair and body care held to pharmacy standard — the range Egypt already knows.</p>
-        <a class="btn btn-white" href="line-normelan.html">Shop the line</a>
-        <p class="panel-count">Line 1 of 4</p>
+        <span class="status" data-en="Live now" data-ar="متاح الآن">Live now</span>
+        <h3 data-en="Normelan" data-ar="نورميلان">Normelan</h3>
+        <p class="desc" data-en="The everyday line. Brightening, hair and body care held to pharmacy standard — the range Egypt already knows."
+           data-ar="خط العناية اليومية. تفتيح وعناية بالشعر والجسم وفق معايير الصيدلة — التشكيلة التي تعرفها مصر بالفعل.">The everyday line. Brightening, hair and body care held to pharmacy standard — the range Egypt already knows.</p>
+        <a class="btn btn-white" href="line-normelan.html" data-en="Shop the line" data-ar="تسوّقي الخط">Shop the line</a>
+        <p class="panel-count" data-en="Line 1 of 4" data-ar="الخط 1 من 4">Line 1 of 4</p>
       </div>
     </article>
 
     <article class="panel panel-inskin">
       <div class="wrap">
-        <span class="status">Coming soon</span>
-        <h3>InSkin</h3>
-        <p class="desc">The first exosome skincare in Egypt. Regenerative actives, imported standard, house price. Be first to know.</p>
-        <form class="notify" id="notifyForm" aria-label="Get notified when InSkin launches">
-          <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
-          <button type="submit">Notify me</button>
+        <span class="status" data-en="Coming soon" data-ar="قريباً">Coming soon</span>
+        <h3 data-en="InSkin" data-ar="إن سكين">InSkin</h3>
+        <p class="desc" data-en="The first exosome skincare in Egypt — manufactured in Poland, priced for Egypt. Be first to know."
+           data-ar="أول عناية بالبشرة بتقنية الإكسوسومات في مصر — تُصنَّع في بولندا وبسعر مصري. كوني أول من يعلم.">The first exosome skincare in Egypt — manufactured in Poland, priced for Egypt. Be first to know.</p>
+        <form class="notify" id="notifyForm" aria-label="Get notified when InSkin launches"
+              data-en-aria="Get notified when InSkin launches" data-ar-aria="سجّلي بريدك ليصلك خبر إطلاق إن سكين">
+          <input type="email" name="email" placeholder="Your email" required
+                 aria-label="Email address" data-en-aria="Email address" data-ar-aria="البريد الإلكتروني"
+                 data-en-ph="Your email" data-ar-ph="بريدك الإلكتروني">
+          <button type="submit" data-en="Notify me" data-ar="أخبروني">Notify me</button>
         </form>
-        <p class="notify-done" id="notifyDone" role="status">You're on the list. We'll write when InSkin opens.</p>
-        <p class="panel-count">Line 2 of 4</p>
+        <p class="notify-done" id="notifyDone" role="status"
+           data-en="You're on the list. We'll write when InSkin opens."
+           data-ar="تم تسجيلك. سنراسلك فور إطلاق إن سكين.">You're on the list. We'll write when InSkin opens.</p>
+        <p class="panel-count" data-en="Line 2 of 4" data-ar="الخط 2 من 4">Line 2 of 4</p>
       </div>
     </article>
 
     <article class="panel panel-greensecret">
       <div class="wrap">
-        <span class="status">In preparation</span>
-        <h3>Green Secret</h3>
-        <p class="desc">Botanical actives from the Green lab — the quiet line, staged for its own moment.</p>
-        <a class="btn btn-ghost" href="#story">Follow the launch</a>
-        <p class="panel-count">Line 3 of 4</p>
+        <span class="status" data-en="In preparation" data-ar="قيد التحضير">In preparation</span>
+        <h3 data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</h3>
+        <p class="desc" data-en="Botanical actives from the Green lab — the quiet line, staged for its own moment."
+           data-ar="مكونات نباتية فعّالة من معمل جرين — الخط الهادئ، يُجهَّز لموسمه الخاص.">Botanical actives from the Green lab — the quiet line, staged for its own moment.</p>
+        <a class="btn btn-ghost" href="line-greensecret.html" data-en="See the first release" data-ar="شاهدي الإصدار الأول">See the first release</a>
+        <p class="panel-count" data-en="Line 3 of 4" data-ar="الخط 3 من 4">Line 3 of 4</p>
       </div>
     </article>
 
     <article class="panel panel-pro on-light">
       <div class="wrap">
-        <span class="status">For clinics &amp; doctors</span>
-        <h3>Professional</h3>
-        <p class="desc">Clinical formulations for practitioners. No retail shop — pricing and dossiers on application.</p>
-        <a class="btn btn-green" href="#contact">Contact the professional desk</a>
-        <p class="panel-count" style="opacity:.45">Line 4 of 4</p>
+        <span class="status" data-en="For clinics &amp; doctors" data-ar="للعيادات والأطباء">For clinics &amp; doctors</span>
+        <h3 data-en="Professional" data-ar="بروفيشنال">Professional</h3>
+        <p class="desc" data-en="Clinical formulations for practitioners. No retail shop — pricing and dossiers on application."
+           data-ar="مستحضرات إكلينيكية للأطباء والممارسين. بدون بيع بالتجزئة — الأسعار والملفات العلمية عند الطلب.">Clinical formulations for practitioners. No retail shop — pricing and dossiers on application.</p>
+        <a class="btn btn-green" href="professional.html" data-en="Contact the professional desk" data-ar="تواصلي مع القسم المهني">Contact the professional desk</a>
+        <p class="panel-count" data-en="Line 4 of 4" data-ar="الخط 4 من 4">Line 4 of 4</p>
       </div>
     </article>
   </section>
@@ -262,43 +143,43 @@
   <!-- featured products — real catalogue, EGP -->
   <section class="featured">
     <div class="wrap">
-      <p class="eyebrow">From the shelves</p>
-      <h2>The Normelan edit.</h2>
+      <p class="eyebrow" data-en="From the shelves" data-ar="من الأرفف">From the shelves</p>
+      <h2 data-en="The Normelan edit." data-ar="مختارات نورميلان.">The Normelan edit.</h2>
     </div>
     <div class="wrap">
       <div class="rail">
         <a class="card" href="product.html">
           <div class="plinth">
-            <span class="tag">Bestseller</span>
+            <span class="tag" data-en="Bestseller" data-ar="الأكثر مبيعاً">Bestseller</span>
             <img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/wash.png" alt="" width="236" height="295" loading="lazy">
           </div>
-          <h4>Normelan Whitening Wash Foam</h4>
-          <p class="price">350 EGP</p>
+          <h4 data-en="Normelan Whitening Wash Foam" data-ar="غسول فوم نورميلان للتبييض">Normelan Whitening Wash Foam</h4>
+          <p class="price" data-en="EGP 350" data-ar="350 ج.م">EGP 350</p>
         </a>
-        <a class="card" href="#">
+        <a class="card" href="shop.html">
           <div class="plinth">
             <img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_26-01-25_11-13-14-265-scaled.png" alt="" width="236" height="295" loading="lazy">
           </div>
-          <h4>Normelan Under Eye Serum</h4>
-          <p class="price">450 EGP</p>
+          <h4 data-en="Normelan Under Eye Serum" data-ar="كريم تحت العين من نورميلان">Normelan Under Eye Serum</h4>
+          <p class="price" data-en="EGP 450" data-ar="450 ج.م">EGP 450</p>
         </a>
-        <a class="card" href="#">
+        <a class="card" href="shop.html">
           <div class="plinth">
             <img src="https://green-pharmaceutical.com/wp-content/uploads/2025/01/Picsart_25-05-07_12-05-55-909-scaled.jpg" alt="" width="236" height="295" loading="lazy">
           </div>
-          <h4>Normelan Moisturizing Cream</h4>
-          <p class="price">445 EGP</p>
+          <h4 data-en="Normelan Moisturizing Cream" data-ar="كريم نورميلان المرطب">Normelan Moisturizing Cream</h4>
+          <p class="price" data-en="EGP 445" data-ar="445 ج.م">EGP 445</p>
         </a>
-        <a class="card" href="#">
+        <a class="card" href="shop.html">
           <div class="plinth">
             <img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_11-59-05-152.png" alt="" width="236" height="295" loading="lazy">
           </div>
-          <h4>Normelan Face Cream</h4>
-          <p class="price">475 EGP</p>
+          <h4 data-en="Normelan Face Cream" data-ar="نورميلان كريم الوجه">Normelan Face Cream</h4>
+          <p class="price" data-en="EGP 475" data-ar="475 ج.م">EGP 475</p>
         </a>
       </div>
       <div class="featured-foot">
-        <a class="btn btn-white" href="line-normelan.html">View all Normelan</a>
+        <a class="btn btn-white" href="line-normelan.html" data-en="View all Normelan" data-ar="كل منتجات نورميلان">View all Normelan</a>
       </div>
     </div>
   </section>
@@ -306,46 +187,78 @@
   <!-- clinical trust band — ink interlude, appearance claims only -->
   <section class="clinical">
     <div class="wrap">
-      <p class="eyebrow">From the lab</p>
-      <h2>Made like medicine. Worn like skincare.</h2>
+      <p class="eyebrow" data-en="From the lab" data-ar="من المعمل">From the lab</p>
+      <h2 data-en="Made like medicine. Worn like skincare."
+          data-ar="يُصنَع كما يُصنَع الدواء. ويُستخدم كعناية يومية.">Made like medicine. Worn like skincare.</h2>
       <div class="stats">
-        <div class="stat"><b>4 wks</b><span>Brighter-looking skin reported with daily use of the Normelan face routine.</span></div>
-        <div class="stat"><b>100%</b><span>Formulated and batch-tested in our own Cairo pharmaceutical facility.</span></div>
-        <div class="stat"><b>0</b><span>Comedogenic ingredients across the Normelan face line.</span></div>
+        <div class="stat"><b data-en="4 wks" data-ar="4 أسابيع">4 wks</b>
+          <span data-en="Brighter-looking skin reported with daily use of the Normelan face routine."
+                data-ar="بشرة تبدو أكثر إشراقاً مع الاستخدام اليومي لروتين نورميلان للوجه.">Brighter-looking skin reported with daily use of the Normelan face routine.</span></div>
+        <div class="stat"><b data-en="100%" data-ar="100%">100%</b>
+          <span data-en="Formulated and batch-tested in our own Cairo pharmaceutical facility."
+                data-ar="تركيب واختبار كل تشغيلة في منشأتنا الدوائية بالقاهرة.">Formulated and batch-tested in our own Cairo pharmaceutical facility.</span></div>
+        <div class="stat"><b data-en="0" data-ar="0">0</b>
+          <span data-en="Comedogenic ingredients across the Normelan face line."
+                data-ar="مكونات تسد المسام في منتجات نورميلان للوجه: صفر.">Comedogenic ingredients across the Normelan face line.</span></div>
       </div>
-      <p class="note">Appearance claims based on in-house consumer perception with daily use. Not a treatment for medical conditions.</p>
+      <p class="note" data-en="Appearance claims based on in-house consumer perception with daily use. Not a treatment for medical conditions."
+         data-ar="ادعاءات المظهر مبنية على تقييم داخلي لانطباع المستخدمين مع الاستخدام اليومي. ليست علاجاً لأي حالة طبية.">Appearance claims based on in-house consumer perception with daily use. Not a treatment for medical conditions.</p>
     </div>
   </section>
 
   <!-- brand story — white interlude -->
   <section class="story on-light" id="story">
     <div class="wrap">
-      <p class="eyebrow">The house</p>
-      <h2>A pharma house, not a beauty brand.</h2>
-      <p>Green Pharmaceutical has made medicine in Egypt for years. Our skincare comes off the same lines, under the same discipline — actives that are weighed, batches that are tested, claims that are kept. That is what "international quality, Egyptian price" costs us, and what it saves you.</p>
-      <a class="link" href="#">Read our story</a>
+      <p class="eyebrow" data-en="The house" data-ar="الدار">The house</p>
+      <h2 data-en="A pharma house, not a beauty brand." data-ar="دار أدوية، وليست مجرد علامة تجميل.">A pharma house, not a beauty brand.</h2>
+      <p data-en='Green Pharmaceutical has made medicine in Egypt for years. Our skincare comes off the same lines, under the same discipline — actives that are weighed, batches that are tested, claims that are kept. That is what "international quality, Egyptian price" costs us, and what it saves you.'
+         data-ar="تصنع جرين فارماسوتيكال الدواء في مصر منذ سنوات. ومستحضراتنا للعناية بالبشرة تخرج من خطوط الإنتاج نفسها وبالانضباط نفسه — مكونات فعّالة تُوزَن بدقة، وتشغيلات تُختبَر، ووعود نلتزم بها. هذا ما تكلّفنا إياه «جودة عالمية بسعر مصري»، وما توفّره لك.">Green Pharmaceutical has made medicine in Egypt for years. Our skincare comes off the same lines, under the same discipline — actives that are weighed, batches that are tested, claims that are kept. That is what "international quality, Egyptian price" costs us, and what it saves you.</p>
+      <a class="link" href="about.html" data-en="Read our story" data-ar="اقرئي قصتنا">Read our story</a>
     </div>
   </section>
 </main>
 
-<footer id="contact">
+<footer>
   <div class="wrap">
-    <div class="foot-value">
-      <p class="en">International quality. Egyptian price.</p>
-      <span class="ar" dir="rtl" lang="ar">جودة عالمية بسعر مصري</span>
-    </div>
+    <p class="foot-value" data-en="International quality. Egyptian price." data-ar="جودة عالمية. بسعر مصري.">International quality. Egyptian price.</p>
     <div class="foot-cols">
-      <div><h5>Shop</h5><a href="line-normelan.html">Normelan</a><a href="#lines">InSkin — soon</a><a href="#lines">Green Secret</a><a href="#lines">Professional</a></div>
-      <div><h5>Help</h5><a href="#">Delivery &amp; COD</a><a href="#">Returns policy</a><a href="#">Track your order</a></div>
-      <div><h5>Company</h5><a href="#story">Our story</a><a href="#">For doctors</a><a href="#">Contact</a></div>
-      <div><h5>Contact</h5><a href="tel:+20">+20 · Cairo, Egypt</a><a href="mailto:care@green-pharmaceutical.com">care@green-pharmaceutical.com</a></div>
+      <div>
+        <h5 data-en="Shop" data-ar="المتجر">Shop</h5>
+        <a href="shop.html" data-en="All products" data-ar="كل المنتجات">All products</a>
+        <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+        <a href="line-inskin.html" data-en="InSkin — soon" data-ar="إن سكين — قريباً">InSkin — soon</a>
+        <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+      </div>
+      <div>
+        <h5 data-en="Help" data-ar="المساعدة">Help</h5>
+        <a href="contact.html" data-en="Delivery &amp; COD" data-ar="التوصيل والدفع عند الاستلام">Delivery &amp; COD</a>
+        <a href="contact.html" data-en="Returns policy" data-ar="سياسة الاسترجاع">Returns policy</a>
+        <a href="cart.html" data-en="Your cart" data-ar="سلة مشترياتك">Your cart</a>
+        <a href="checkout.html" data-en="Checkout" data-ar="إتمام الطلب">Checkout</a>
+      </div>
+      <div>
+        <h5 data-en="Company" data-ar="الشركة">Company</h5>
+        <a href="about.html" data-en="Our story" data-ar="قصتنا">Our story</a>
+        <a href="professional.html" data-en="For clinics &amp; doctors" data-ar="للعيادات والأطباء">For clinics &amp; doctors</a>
+        <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+      </div>
+      <div>
+        <h5 data-en="Contact" data-ar="التواصل">Contact</h5>
+        <a href="tel:02238753895" dir="ltr">02238753895</a>
+        <a href="mailto:care@green-pharmaceutical.com" dir="ltr">care@green-pharmaceutical.com</a>
+        <a href="contact.html" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</a>
+      </div>
     </div>
     <div class="foot-base">
-      <span>© 2026 Green Pharmaceutical</span><span>Privacy</span><span>Terms</span><span>Cash on delivery · Paymob secure payment</span>
+      <span data-en="© 2026 Green Pharmaceutical" data-ar="© 2026 جرين فارماسوتيكال">© 2026 Green Pharmaceutical</span>
+      <span data-en="Privacy" data-ar="الخصوصية">Privacy</span>
+      <span data-en="Terms" data-ar="الشروط">Terms</span>
+      <span data-en="Cash on delivery · Paymob secure payment" data-ar="الدفع عند الاستلام · دفع آمن عبر باي موب">Cash on delivery · Paymob secure payment</span>
     </div>
   </div>
 </footer>
 
+<script src="i18n.js"></script>
 <script>
   // InSkin notify-me (mock)
   var f=document.getElementById('notifyForm');

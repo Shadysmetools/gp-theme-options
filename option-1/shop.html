@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"
+      data-title-en="Shop all products — EGP | Green Pharmaceutical"
+      data-title-ar="تسوّق كل المنتجات | جرين فارماسيوتيكال">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop all products — EGP | Green Pharmaceutical</title>
+<!-- OPTION 1 — "Apothecary Editorial" · Shop: the full formulary. Real WooCommerce catalogue (audit/products.json),
+     pharma dispensing-label cards, static line filter chips. Shared tokens: theme.css · bilingual engine: i18n.js. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<script src="i18n.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
+
+<div class="announce" data-en="Cash on delivery across Egypt · Delivery in 2–4 days" data-ar="الدفع عند الاستلام في جميع محافظات مصر · التوصيل خلال 2–4 أيام">Cash on delivery across Egypt · Delivery in 2–4 days</div>
+
+<header class="site">
+  <div class="site-in">
+    <a class="wordmark" href="index.html" aria-label="Green Pharmaceutical — home"><b>GREEN</b><span>PHARMACEUTICAL</span></a>
+    <div class="site-tools">
+      <button type="button" class="lang-toggle" lang="ar" data-en="عربي" data-ar="English" data-en-aria="التبديل إلى العربية" data-ar-aria="Switch to English" aria-label="التبديل إلى العربية">عربي</button>
+      <a class="cartlink" href="cart.html" data-en="Cart (2)" data-ar="السلة (2)" data-en-aria="Cart, 2 items" data-ar-aria="السلة، منتجان" aria-label="Cart, 2 items">Cart (2)</a>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+    <a href="shop.html" aria-current="page" data-en="Shop" data-ar="المتجر">Shop</a>
+    <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+    <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+    <a href="line-inskin.html" data-en="InSkin" data-ar="إن سكين">InSkin</a>
+    <a href="professional.html" data-en="Doctors" data-ar="للأطباء">Doctors</a>
+    <a href="about.html" data-en="About" data-ar="قصتنا">About</a>
+    <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- PAGE HEAD -->
+  <section style="padding-bottom:26px">
+    <div class="wrap">
+      <p class="eyebrow" data-en="The formulary · EGP" data-ar="الكتالوج الكامل · بالجنيه المصري">The formulary · EGP</p>
+      <h1 class="h-lg" data-en="All products" data-ar="كل المنتجات">All products</h1>
+      <p class="lede" style="margin-top:14px" data-en="Every label the house dispenses — 26 products across Normelan, Green Secret and the specialist range, all made under pharmaceutical quality control." data-ar="كل الملصقات التي تصرفها الدار — 26 منتجًا عبر نورميلان وجرين سيكريت والمستحضرات المتخصصة، وكلها تُصنَع تحت مراقبة جودة دوائية.">Every label the house dispenses — 26 products across Normelan, Green Secret and the specialist range, all made under pharmaceutical quality control.</p>
+    </div>
+  </section>
+
+  <!-- FILTERS — static for design review -->
+  <section style="padding:0 0 30px">
+    <div class="wrap">
+      <div class="chiprow">
+        <span class="chiprow-label" data-en="Line" data-ar="الخط">Line</span>
+        <div class="chips" role="group" data-en-aria="Filter by line" data-ar-aria="التصفية حسب الخط" aria-label="Filter by line">
+          <button type="button" class="chip" aria-pressed="true" data-en="All" data-ar="الكل">All</button>
+          <button type="button" class="chip" aria-pressed="false" data-en="Normelan" data-ar="نورميلان">Normelan</button>
+          <button type="button" class="chip" aria-pressed="false" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</button>
+          <button type="button" class="chip" aria-pressed="false" data-en="Specialist" data-ar="متخصص">Specialist</button>
+          <button type="button" class="chip" aria-pressed="false" data-en="Sets" data-ar="المجموعات">Sets</button>
+          <button type="button" class="chip soon" aria-pressed="false" data-en="InSkin — soon" data-ar="إن سكين — قريبًا">InSkin — soon</button>
+        </div>
+      </div>
+      <div class="chiprow">
+        <span class="chiprow-label" data-en="Care" data-ar="العناية">Care</span>
+        <div class="chips" role="group" data-en-aria="Filter by care area" data-ar-aria="التصفية حسب نوع العناية" aria-label="Filter by care area">
+          <button type="button" class="chip" aria-pressed="false" data-en="Face" data-ar="الوجه">Face</button>
+          <button type="button" class="chip" aria-pressed="false" data-en="Body" data-ar="الجسم">Body</button>
+          <button type="button" class="chip" aria-pressed="false" data-en="Hair" data-ar="الشعر">Hair</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE GRID — real catalogue, EGP -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2">
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/wash.png" alt="Normelan Whitening Wash Foam" data-en-alt="Normelan Whitening Wash Foam" data-ar-alt="غسول فوم نورميلان للتبييض" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 32136</span></div>
+            <p class="lc-name" data-en="Whitening Wash Foam" data-ar="غسول فوم نورميلان للتبييض">Whitening Wash Foam</p>
+            <p class="lc-active" data-en="Kojic acid · Marine collagen" data-ar="حمض الكوجيك · كولاجين بحري">Kojic acid · Marine collagen</p>
+            <div class="lc-row"><span data-en="Foam" data-ar="فوم">Foam</span><span class="dots"></span><span class="price" data-en="EGP 350" data-ar="350 ج.م">EGP 350</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/08/%D9%88%D9%88.png" alt="Normelan Advanced Cleanser" data-en-alt="Normelan Advanced Cleanser" data-ar-alt="غسول نورميلان" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 612</span></div>
+            <p class="lc-name" data-en="Advanced Cleanser" data-ar="غسول نورميلان">Advanced Cleanser</p>
+            <p class="lc-active" data-en="Daily deep cleanse" data-ar="تنظيف عميق يومي">Daily deep cleanse</p>
+            <div class="lc-row"><span data-en="Cleanser" data-ar="غسول">Cleanser</span><span class="dots"></span><span class="price" data-en="EGP 330" data-ar="330 ج.م">EGP 330</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_26-01-25_11-13-14-265-scaled.png" alt="Normelan Under Eye Serum" data-en-alt="Normelan Under Eye Serum" data-ar-alt="كريم تحت العين من نورميلان" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 606</span></div>
+            <p class="lc-name" data-en="Under Eye Serum" data-ar="كريم تحت العين من نورميلان">Under Eye Serum</p>
+            <p class="lc-active" data-en="Brightens the eye contour" data-ar="ينير محيط العين">Brightens the eye contour</p>
+            <div class="lc-row"><span data-en="Serum" data-ar="سيرم">Serum</span><span class="dots"></span><span class="price" data-en="EGP 450" data-ar="450 ج.م">EGP 450</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_11-59-05-152.png" alt="Normelan Face Cream" data-en-alt="Normelan Face Cream" data-ar-alt="نورميلان كريم الوجه" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 179</span></div>
+            <p class="lc-name" data-en="Face Cream" data-ar="نورميلان كريم الوجه">Face Cream</p>
+            <p class="lc-active" data-en="Even-tone daily care" data-ar="عناية يومية لتوحيد اللون">Even-tone daily care</p>
+            <div class="lc-row"><span data-en="Cream" data-ar="كريم">Cream</span><span class="dots"></span><span class="price" data-en="EGP 475" data-ar="475 ج.م">EGP 475</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/11/Picsart_25-05-07_12-05-30-975-2-scaled.jpg" alt="Normelan Anti Wrinkle Cream" data-en-alt="Normelan Anti Wrinkle Cream" data-ar-alt="نورميلان كريم للخطوط الرفيعة" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 28510</span></div>
+            <p class="lc-name" data-en="Anti Wrinkle Cream" data-ar="نورميلان كريم للخطوط الرفيعة">Anti Wrinkle Cream</p>
+            <p class="lc-active" data-en="Smooths the look of fine lines" data-ar="ينعّم مظهر الخطوط الرفيعة">Smooths the look of fine lines</p>
+            <div class="lc-row"><span data-en="Cream" data-ar="كريم">Cream</span><span class="dots"></span><span class="price" data-en="EGP 405" data-ar="405 ج.م">EGP 405</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/11/Picsart_25-05-07_12-02-50-874-scaled.jpg" alt="Normelan Cica Cream" data-en-alt="Normelan Cica Cream" data-ar-alt="نورميلان سيكا كريم" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 28516</span></div>
+            <p class="lc-name" data-en="Cica Cream" data-ar="نورميلان سيكا كريم">Cica Cream</p>
+            <p class="lc-active" data-en="Calms irritated skin" data-ar="يهدّئ البشرة المتهيجة">Calms irritated skin</p>
+            <div class="lc-row"><span data-en="Cream" data-ar="كريم">Cream</span><span class="dots"></span><span class="price" data-en="EGP 290" data-ar="290 ج.م">EGP 290</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/11/Picsart_25-05-07_12-07-42-989-scaled.jpg" alt="Normelan Eye Lashes Advanced" data-en-alt="Normelan Eye Lashes Advanced" data-ar-alt="نورميلان ماسكرا الرموش" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face" data-ar="نورميلان · الوجه">Normelan · Face</span><span class="no">№ 28502</span></div>
+            <p class="lc-name" data-en="Eye Lashes Advanced" data-ar="نورميلان ماسكرا الرموش">Eye Lashes Advanced</p>
+            <p class="lc-active" data-en="Fuller-looking lashes" data-ar="مظهر أكثف للرموش">Fuller-looking lashes</p>
+            <div class="lc-row"><span data-en="Serum" data-ar="سيرم">Serum</span><span class="dots"></span><span class="price" data-en="EGP 435" data-ar="435 ج.م">EGP 435</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/all-Sun-Screen.webp" alt="Normelan Sunscreen Cream Gel" data-en-alt="Normelan Sunscreen Cream Gel" data-ar-alt="نورميلان واقي الشمس" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face / Body" data-ar="نورميلان · الوجه / الجسم">Normelan · Face / Body</span><span class="no">№ 614</span></div>
+            <p class="lc-name" data-en="Sunscreen Cream Gel" data-ar="نورميلان واقي الشمس">Sunscreen Cream Gel</p>
+            <p class="lc-active" data-en="Daily UV protection" data-ar="حماية يومية من أشعة الشمس">Daily UV protection</p>
+            <div class="lc-row"><span data-en="Cream gel" data-ar="كريم جل">Cream gel</span><span class="dots"></span><span class="price" data-en="EGP 350" data-ar="350 ج.م">EGP 350</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/01/Picsart_25-05-07_12-05-55-909-scaled.jpg" alt="Normelan Moisturizing Cream" data-en-alt="Normelan Moisturizing Cream" data-ar-alt="كريم نورميلان المرطب" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Face / Body" data-ar="نورميلان · الوجه / الجسم">Normelan · Face / Body</span><span class="no">№ 28992</span></div>
+            <p class="lc-name" data-en="Moisturizing Cream" data-ar="كريم نورميلان المرطب">Moisturizing Cream</p>
+            <p class="lc-active" data-en="Daily barrier comfort" data-ar="راحة يومية لحاجز البشرة">Daily barrier comfort</p>
+            <div class="lc-row"><span data-en="Cream" data-ar="كريم">Cream</span><span class="dots"></span><span class="price" data-en="EGP 445" data-ar="445 ج.م">EGP 445</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/%D8%B3%D8%B3-1.png" alt="Salizac Lotion" data-en-alt="Salizac Lotion" data-ar-alt="ساليزاك لوشن" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Specialist · Face" data-ar="متخصص · الوجه">Specialist · Face</span><span class="no">№ 186</span></div>
+            <p class="lc-name" data-en="Salizac Lotion" data-ar="ساليزاك لوشن">Salizac Lotion</p>
+            <p class="lc-active" data-en="Salicylic acid care" data-ar="عناية بحمض الساليسيليك">Salicylic acid care</p>
+            <div class="lc-row"><span data-en="Lotion" data-ar="لوشن">Lotion</span><span class="dots"></span><span class="price" data-en="EGP 320" data-ar="320 ج.م">EGP 320</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_12-05-04-886-scaled.jpg" alt="Oilysal Face Lotion" data-en-alt="Oilysal Face Lotion" data-ar-alt="اويليسال لوشن" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Specialist · Face" data-ar="متخصص · الوجه">Specialist · Face</span><span class="no">№ 183</span></div>
+            <p class="lc-name" data-en="Oilysal Face Lotion" data-ar="اويليسال لوشن">Oilysal Face Lotion</p>
+            <p class="lc-active" data-en="For oily, breakout-prone skin" data-ar="للبشرة الدهنية المعرضة للحبوب">For oily, breakout-prone skin</p>
+            <div class="lc-row"><span data-en="Lotion" data-ar="لوشن">Lotion</span><span class="dots"></span><span class="price" data-en="EGP 400" data-ar="400 ج.م">EGP 400</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_12-00-10-460-scaled.jpg" alt="Retifill Cream" data-en-alt="Retifill Cream" data-ar-alt="كريم ريتيفيل" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Specialist · Face" data-ar="متخصص · الوجه">Specialist · Face</span><span class="no">№ 184</span></div>
+            <p class="lc-name" data-en="Retifill Cream" data-ar="كريم ريتيفيل">Retifill Cream</p>
+            <p class="lc-active" data-en="Firms the look of fine lines" data-ar="يشدّ مظهر الخطوط الرفيعة">Firms the look of fine lines</p>
+            <div class="lc-row"><span data-en="Cream" data-ar="كريم">Cream</span><span class="dots"></span><span class="price" data-en="EGP 440" data-ar="440 ج.م">EGP 440</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-04-27-839-scaled.jpg" alt="Scarvio Cream" data-en-alt="Scarvio Cream" data-ar-alt="كريم سكارفيو" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Specialist · Face / Body" data-ar="متخصص · الوجه / الجسم">Specialist · Face / Body</span><span class="no">№ 608</span></div>
+            <p class="lc-name" data-en="Scarvio Cream" data-ar="كريم سكارفيو">Scarvio Cream</p>
+            <p class="lc-active" data-en="Softens the look of scars" data-ar="يخفف مظهر الندبات">Softens the look of scars</p>
+            <div class="lc-row"><span data-en="Cream" data-ar="كريم">Cream</span><span class="dots"></span><span class="price" data-en="EGP 260" data-ar="260 ج.م">EGP 260</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_12-03-46-336-scaled.jpg" alt="Normelan Stretch Marks Lotion" data-en-alt="Normelan Stretch Marks Lotion" data-ar-alt="نورميلان لوشن لعلامات التمدد" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Body" data-ar="نورميلان · الجسم">Normelan · Body</span><span class="no">№ 182</span></div>
+            <p class="lc-name" data-en="Stretch Marks Lotion" data-ar="نورميلان لوشن لعلامات التمدد">Stretch Marks Lotion</p>
+            <p class="lc-active" data-en="Smooths stretch-mark texture" data-ar="ينعّم ملمس علامات التمدد">Smooths stretch-mark texture</p>
+            <div class="lc-row"><span data-en="Lotion" data-ar="لوشن">Lotion</span><span class="dots"></span><span class="price" data-en="EGP 435" data-ar="435 ج.م">EGP 435</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-09-06_14-13-44-560.png" alt="Normelan Sensitive Lotion" data-en-alt="Normelan Sensitive Lotion" data-ar-alt="لوشن نورميلان سينسيتيف" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Body" data-ar="نورميلان · الجسم">Normelan · Body</span><span class="no">№ 181</span></div>
+            <p class="lc-name" data-en="Sensitive Lotion" data-ar="لوشن نورميلان سينسيتيف">Sensitive Lotion</p>
+            <p class="lc-active" data-en="For reactive, delicate skin" data-ar="للبشرة الحساسة سريعة التفاعل">For reactive, delicate skin</p>
+            <div class="lc-row"><span data-en="Lotion" data-ar="لوشن">Lotion</span><span class="dots"></span><span class="price" data-en="EGP 465" data-ar="465 ج.م">EGP 465</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/body-50.png" alt="Normelan Body Lotion 50 ml" data-en-alt="Normelan Body Lotion 50 ml" data-ar-alt="لوشن نورميلان للجسم 50 مل" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Body" data-ar="نورميلان · الجسم">Normelan · Body</span><span class="no">№ 178</span></div>
+            <p class="lc-name" data-en="Body Lotion 50 ml" data-ar="لوشن نورميلان للجسم 50 مل">Body Lotion 50 ml</p>
+            <p class="lc-active" data-en="Daily body moisture" data-ar="ترطيب يومي للجسم">Daily body moisture</p>
+            <div class="lc-row"><span data-en="Lotion" data-ar="لوشن">Lotion</span><span class="dots"></span><span class="price" data-en="EGP 525" data-ar="525 ج.م">EGP 525</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-02-24-081-scaled.jpg" alt="Normelan Active Shampoo" data-en-alt="Normelan Active Shampoo" data-ar-alt="شامبو نورميلان">
+          </div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Hair" data-ar="نورميلان · الشعر">Normelan · Hair</span><span class="no">№ 610</span></div>
+            <p class="lc-name" data-en="Active Shampoo" data-ar="شامبو نورميلان">Active Shampoo</p>
+            <p class="lc-active" data-en="Gentle scalp cleanse" data-ar="تنظيف لطيف لفروة الرأس">Gentle scalp cleanse</p>
+            <div class="lc-row"><span data-en="Shampoo" data-ar="شامبو">Shampoo</span><span class="dots"></span><span class="price" data-en="EGP 295" data-ar="295 ج.م">EGP 295</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-07-15-387-scaled.jpg" alt="Normelan Hair Mask" data-en-alt="Normelan Hair Mask" data-ar-alt="ماسك نورميلان للشعر" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Hair" data-ar="نورميلان · الشعر">Normelan · Hair</span><span class="no">№ 604</span></div>
+            <p class="lc-name" data-en="Hair Mask" data-ar="ماسك نورميلان للشعر">Hair Mask</p>
+            <p class="lc-active" data-en="Deep repair for dry hair" data-ar="إصلاح عميق للشعر الجاف">Deep repair for dry hair</p>
+            <div class="lc-row"><span data-en="Mask" data-ar="ماسك">Mask</span><span class="dots"></span><span class="price" data-en="EGP 315" data-ar="315 ج.م">EGP 315</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-03-20-869-scaled.jpg" alt="Normelan Active Hair Serum" data-en-alt="Normelan Active Hair Serum" data-ar-alt="نورميلان سيرم الشعر" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Hair" data-ar="نورميلان · الشعر">Normelan · Hair</span><span class="no">№ 600</span></div>
+            <p class="lc-name" data-en="Active Hair Serum" data-ar="نورميلان سيرم الشعر">Active Hair Serum</p>
+            <p class="lc-active" data-en="Strengthens and smooths" data-ar="يقوّي الشعر وينعّمه">Strengthens and smooths</p>
+            <div class="lc-row"><span data-en="Serum" data-ar="سيرم">Serum</span><span class="dots"></span><span class="price" data-en="EGP 475" data-ar="475 ج.م">EGP 475</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/Picsart_25-07-14_16-06-35-912.png" alt="Normelan Hair Growth Ampoules" data-en-alt="Normelan Hair Growth Ampoules" data-ar-alt="أمبولات نورميلان لنمو الشعر" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Hair" data-ar="نورميلان · الشعر">Normelan · Hair</span><span class="no">№ 32145</span></div>
+            <p class="lc-name" data-en="Hair Growth Ampoules" data-ar="أمبولات نورميلان لنمو الشعر">Hair Growth Ampoules</p>
+            <p class="lc-active" data-en="Targets hair-fall" data-ar="يستهدف تساقط الشعر">Targets hair-fall</p>
+            <div class="lc-row"><span data-en="Ampoules" data-ar="أمبولات">Ampoules</span><span class="dots"></span><span class="price" data-en="EGP 600" data-ar="600 ج.م">EGP 600</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2026/04/%D9%85%D9%8A%D9%86%D9%88-%D9%85%D8%A7%D9%83%D8%B3.png" alt="Normelan Minomax Hair Solution" data-en-alt="Normelan Minomax Hair Solution" data-ar-alt="نورميلان مينوماكس محلول الشعر" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Normelan · Hair" data-ar="نورميلان · الشعر">Normelan · Hair</span><span class="no">№ 40720</span></div>
+            <p class="lc-name" data-en="Minomax Hair Solution" data-ar="نورميلان مينوماكس محلول الشعر">Minomax Hair Solution</p>
+            <p class="lc-active" data-en="Daily density support" data-ar="دعم يومي لكثافة الشعر">Daily density support</p>
+            <div class="lc-row"><span data-en="Solution" data-ar="محلول">Solution</span><span class="dots"></span><span class="price" data-en="EGP 295" data-ar="295 ج.م">EGP 295</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2026/06/%D8%A4%D9%87%D8%A4%D8%B4-scaled.png" alt="Green Secret Cica Aerosol 200 ml" data-en-alt="Green Secret Cica Aerosol 200 ml" data-ar-alt="جرين سيكريت سيكا سبراي 200 مل" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span data-en="Green Secret · Face / Body" data-ar="جرين سيكريت · الوجه / الجسم">Green Secret · Face / Body</span><span class="no">№ 41576</span></div>
+            <p class="lc-name" data-en="Cica Aerosol 200 ml" data-ar="سيكا سبراي 200 مل">Cica Aerosol 200 ml</p>
+            <p class="lc-active" data-en="Centella repair spray" data-ar="سبراي إصلاح بالسنتيلا">Centella repair spray</p>
+            <div class="lc-row"><span data-en="Aerosol" data-ar="سبراي">Aerosol</span><span class="dots"></span><span class="price" data-en="EGP 490" data-ar="490 ج.م">EGP 490</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/09/Picsart_25-09-29_20-47-14-457.png" alt="Full Care Set" data-en-alt="Full Care Set" data-ar-alt="مجموعة العناية الكاملة" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span class="sale" data-en="Sale · Set" data-ar="خصم · مجموعة">Sale · Set</span><span class="no">№ 35112</span></div>
+            <p class="lc-name" data-en="Full Care Set" data-ar="مجموعة العناية الكاملة">Full Care Set</p>
+            <p class="lc-active" data-en="Cleanse, treat, protect — complete" data-ar="روتين كامل: تنظيف وعلاج وحماية">Cleanse, treat, protect — complete</p>
+            <div class="lc-row"><span data-en="Set" data-ar="مجموعة">Set</span><span class="dots"></span><span class="was" data-en="EGP 1,465" data-ar="1,465 ج.م">EGP 1,465</span><span class="price" data-en="EGP 1,246" data-ar="1,246 ج.م">EGP 1,246</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/09/Picsart_26-02-26_01-48-34-107-1-scaled.png" alt="Anti-Wrinkles Bundle" data-en-alt="Anti-Wrinkles Bundle" data-ar-alt="باقة مكافحة التجاعيد" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span class="sale" data-en="Sale · Set" data-ar="خصم · مجموعة">Sale · Set</span><span class="no">№ 34410</span></div>
+            <p class="lc-name" data-en="Anti-Wrinkles Bundle" data-ar="باقة مكافحة التجاعيد">Anti-Wrinkles Bundle</p>
+            <p class="lc-active" data-en="The fine-lines pair" data-ar="ثنائي مقاومة الخطوط الرفيعة">The fine-lines pair</p>
+            <div class="lc-row"><span data-en="Set" data-ar="مجموعة">Set</span><span class="dots"></span><span class="was" data-en="EGP 1,145" data-ar="1,145 ج.م">EGP 1,145</span><span class="price" data-en="EGP 1,030" data-ar="1,030 ج.م">EGP 1,030</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/02/%D8%A8%D9%86%D8%AF%D9%84-50-%D8%AC%D8%AF%D9%8A%D8%AF.png" alt="Bright and Smooth Bundle" data-en-alt="Bright and Smooth Bundle" data-ar-alt="باقة مشرقة وناعمة" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span class="sale" data-en="Sale · Set" data-ar="خصم · مجموعة">Sale · Set</span><span class="no">№ 29606</span></div>
+            <p class="lc-name" data-en="Bright and Smooth Bundle" data-ar="باقة مشرقة وناعمة">Bright and Smooth Bundle</p>
+            <p class="lc-active" data-en="Body brightening duo" data-ar="ثنائي تفتيح الجسم">Body brightening duo</p>
+            <div class="lc-row"><span data-en="Set" data-ar="مجموعة">Set</span><span class="dots"></span><span class="was" data-en="EGP 755" data-ar="755 ج.م">EGP 755</span><span class="price" data-en="EGP 680" data-ar="680 ج.م">EGP 680</span></div>
+          </div>
+        </a>
+
+        <a class="label-card" href="product.html">
+          <div class="lc-media"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/02/kit-scaled.jpg" alt="Hair Kit with free make-up bag" data-en-alt="Hair Kit with free make-up bag" data-ar-alt="مجموعة العناية بالشعر مع شنطة مكياج هدية" loading="lazy"></div>
+          <div class="lc-body">
+            <div class="lc-top"><span class="sale" data-en="Sale · Set" data-ar="خصم · مجموعة">Sale · Set</span><span class="no">№ 1106</span></div>
+            <p class="lc-name" data-en="Hair Kit + Free Make-Up Bag" data-ar="مجموعة العناية بالشعر + شنطة مكياج هدية">Hair Kit + Free Make-Up Bag</p>
+            <p class="lc-active" data-en="Shampoo · Mask · Serum" data-ar="شامبو · ماسك · سيرم">Shampoo · Mask · Serum</p>
+            <div class="lc-row"><span data-en="Kit" data-ar="طقم">Kit</span><span class="dots"></span><span class="was" data-en="EGP 1,085" data-ar="1,085 ج.م">EGP 1,085</span><span class="price" data-en="EGP 868" data-ar="868 ج.م">EGP 868</span></div>
+          </div>
+        </a>
+
+      </div>
+      <p class="footnote" data-en="Prices as listed on green-pharmaceutical.com at migration audit. InSkin joins the formulary at launch." data-ar="الأسعار كما هي مدرجة على الموقع الحالي وقت مراجعة الترحيل. ينضم خط إن سكين إلى الكتالوج عند الإطلاق.">Prices as listed on green-pharmaceutical.com at migration audit. InSkin joins the formulary at launch.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-word"><b>GREEN</b><span>PHARMACEUTICAL</span></div>
+    <p class="f-value" data-en="International quality. Egyptian price." data-ar="جودة عالمية. بسعر مصري.">International quality. Egyptian price.</p>
+    <div class="f-cols">
+      <div>
+        <h4 data-en="Shop" data-ar="تسوّق">Shop</h4>
+        <a href="shop.html" data-en="All products" data-ar="كل المنتجات">All products</a>
+        <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+        <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+        <a href="line-inskin.html" data-en="InSkin — soon" data-ar="إن سكين — قريبًا">InSkin — soon</a>
+      </div>
+      <div>
+        <h4 data-en="Help" data-ar="المساعدة">Help</h4>
+        <a href="contact.html" data-en="Contact us" data-ar="اتصل بنا">Contact us</a>
+        <a href="contact.html" data-en="Delivery &amp; COD" data-ar="التوصيل والدفع عند الاستلام">Delivery &amp; COD</a>
+        <a href="about.html#policies" data-en="Returns policy" data-ar="سياسة الاسترجاع">Returns policy</a>
+        <a href="about.html#policies" data-en="Privacy" data-ar="الخصوصية">Privacy</a>
+      </div>
+      <div>
+        <h4 data-en="Visit" data-ar="تواصل">Visit</h4>
+        <a href="tel:02238753895" dir="ltr">02238753895</a>
+        <a href="mailto:info@green-pharmaceutical.com" dir="ltr">info@green-pharmaceutical.com</a>
+        <a href="contact.html" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</a>
+      </div>
+      <div>
+        <h4 data-en="For doctors" data-ar="للأطباء">For doctors</h4>
+        <a href="professional.html" data-en="Professional line" data-ar="الخط المهني">Professional line</a>
+        <a href="professional.html" data-en="Clinic supply" data-ar="توريد العيادات">Clinic supply</a>
+      </div>
+    </div>
+    <div class="f-pay">
+      <span data-en="Cash on delivery" data-ar="الدفع عند الاستلام">Cash on delivery</span>
+      <span data-en="Cards via Paymob" data-ar="بطاقات عبر باي موب">Cards via Paymob</span>
+      <span data-en="Delivery by Bosta" data-ar="التوصيل مع بوسطة">Delivery by Bosta</span>
+    </div>
+    <p class="f-legal" data-en="© 2026 Green Pharmaceutical. All rights reserved." data-ar="© 2026 جرين فارماسيوتيكال. جميع الحقوق محفوظة.">© 2026 Green Pharmaceutical. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

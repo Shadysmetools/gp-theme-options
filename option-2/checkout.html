@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"
+      data-title-en="Checkout — Green Pharmaceutical"
+      data-title-ar="إتمام الطلب — جرين فارماسوتيكال">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — Green Pharmaceutical</title>
+<!--
+  THEME OPTION 2 — "DEEP GREEN HOUSE" · Checkout — COD-first mock
+  Cash on delivery is the SELECTED default (Egyptian market); Paymob card is secondary.
+  Orange budget on this page: the selected payment ring + the Place-order action.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="house.css">
+</head>
+<body>
+
+<div class="announce" data-en="Cash on delivery across Egypt" data-ar="الدفع عند الاستلام في جميع أنحاء مصر">Cash on delivery across Egypt</div>
+
+<header>
+  <div class="wrap header-row">
+    <!-- wordmark stand-in: replace with the CI SVG lockup in the theme build (the logo never translates) -->
+    <a class="wordmark" href="index.html" aria-label="Green Pharmaceutical — home"
+       data-en-aria="Green Pharmaceutical — home" data-ar-aria="جرين فارماسوتيكال — الصفحة الرئيسية">
+      <b>GREEN</b><span>PHARMACEUTICAL</span>
+    </a>
+    <div class="header-actions">
+      <button class="lang" id="langToggle" type="button" lang="ar" dir="rtl" aria-label="التبديل إلى العربية">عربي</button>
+      <a class="cart-link" href="cart.html" data-en="Cart (2)" data-ar="السلة (2)">Cart (2)</a>
+    </div>
+  </div>
+  <nav class="nav-strip" aria-label="Main" data-en-aria="Main" data-ar-aria="التنقل الرئيسي">
+    <div class="wrap">
+      <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="shop.html" data-en="Shop" data-ar="المتجر">Shop</a>
+      <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+      <a href="line-inskin.html" data-en="InSkin" data-ar="إن سكين">InSkin</a>
+      <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+      <a href="professional.html" data-en="Professional" data-ar="بروفيشنال">Professional</a>
+      <a href="about.html" data-en="About" data-ar="قصتنا">About</a>
+      <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="co-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-en="Secure checkout" data-ar="إتمام آمن للطلب">Secure checkout</p>
+      <h1 data-en="Checkout." data-ar="إتمام الطلب.">Checkout.</h1>
+      <p data-en="2 items · delivery across Egypt · pay when it arrives"
+         data-ar="منتجان · التوصيل لجميع المحافظات · ادفعي عند الاستلام">2 items · delivery across Egypt · pay when it arrives</p>
+    </div>
+  </section>
+
+  <section class="co-sec">
+    <div class="wrap co-cols">
+      <form aria-label="Delivery and payment" data-en-aria="Delivery and payment" data-ar-aria="التوصيل والدفع" onsubmit="return false">
+        <div class="co-block">
+          <h2 data-en="Delivery details." data-ar="بيانات التوصيل.">Delivery details.</h2>
+          <div class="field">
+            <label for="oname" data-en="Full name" data-ar="الاسم بالكامل">Full name</label>
+            <input id="oname" name="name" type="text" required
+                   placeholder="Your name" data-en-ph="Your name" data-ar-ph="اسمك">
+          </div>
+          <div class="field">
+            <label for="ophone" data-en="Phone (for the courier)" data-ar="رقم الهاتف (للمندوب)">Phone (for the courier)</label>
+            <input id="ophone" name="phone" type="tel" dir="ltr" required
+                   placeholder="01X XXXX XXXX" data-en-ph="01X XXXX XXXX" data-ar-ph="01X XXXX XXXX">
+          </div>
+          <div class="field">
+            <label for="ogov" data-en="Governorate" data-ar="المحافظة">Governorate</label>
+            <select id="ogov" name="governorate">
+              <option data-en="Cairo" data-ar="القاهرة">Cairo</option>
+              <option data-en="Giza" data-ar="الجيزة">Giza</option>
+              <option data-en="Alexandria" data-ar="الإسكندرية">Alexandria</option>
+              <option data-en="Dakahlia" data-ar="الدقهلية">Dakahlia</option>
+              <option data-en="Sharqia" data-ar="الشرقية">Sharqia</option>
+              <option data-en="Other governorate" data-ar="محافظة أخرى">Other governorate</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="oaddr" data-en="Address" data-ar="العنوان">Address</label>
+            <textarea id="oaddr" name="address" required
+                      placeholder="Street, building, floor, apartment"
+                      data-en-ph="Street, building, floor, apartment"
+                      data-ar-ph="الشارع، العمارة، الدور، الشقة"></textarea>
+          </div>
+        </div>
+
+        <div class="co-block">
+          <h2 data-en="Payment." data-ar="الدفع.">Payment.</h2>
+          <label class="pay-card">
+            <input type="radio" name="pay" value="cod" checked>
+            <span class="pay-top"><span class="pay-dot" aria-hidden="true"></span>
+              <span class="pay-title"><span data-en="Cash on delivery" data-ar="الدفع عند الاستلام">Cash on delivery</span>
+                <span class="pay-flag" data-en="Most chosen in Egypt" data-ar="الأكثر اختياراً في مصر">Most chosen in Egypt</span></span></span>
+            <span class="pay-desc" data-en="Pay in cash when your order arrives. Check the products at the door before you pay."
+                  data-ar="ادفعي نقداً عند وصول طلبك. افحصي المنتجات على الباب قبل الدفع.">Pay in cash when your order arrives. Check the products at the door before you pay.</span>
+          </label>
+          <label class="pay-card">
+            <input type="radio" name="pay" value="card">
+            <span class="pay-top"><span class="pay-dot" aria-hidden="true"></span>
+              <span class="pay-title"><span data-en="Card — Paymob secure" data-ar="بطاقة — دفع آمن عبر باي موب">Card — Paymob secure</span></span></span>
+            <span class="pay-desc" data-en="Visa, Mastercard and Meeza, processed by Paymob. You'll be redirected to pay."
+                  data-ar="فيزا وماستركارد وميزة، عبر بوابة باي موب. سيتم تحويلك لإتمام الدفع.">Visa, Mastercard and Meeza, processed by Paymob. You'll be redirected to pay.</span>
+          </label>
+        </div>
+
+        <div class="place">
+          <button class="btn btn-orange" type="submit"
+                  data-en="Place order — pay on delivery" data-ar="تأكيد الطلب — الدفع عند الاستلام">Place order — pay on delivery</button>
+          <p class="micro" data-en="By placing your order you agree to the delivery and returns policies. No payment is taken online for cash orders."
+             data-ar="بتأكيد الطلب فإنك توافقين على سياستي التوصيل والاسترجاع. لا يُحصَّل أي مبلغ إلكترونياً لطلبات الدفع عند الاستلام.">By placing your order you agree to the delivery and returns policies. No payment is taken online for cash orders.</p>
+        </div>
+      </form>
+
+      <aside class="co-block" aria-label="Order summary" data-en-aria="Order summary" data-ar-aria="ملخص الطلب">
+        <h2 data-en="Your order." data-ar="طلبك.">Your order.</h2>
+        <div class="co-sum">
+          <div class="citem">
+            <div class="thumb"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/wash.png" alt=""
+                 data-en-alt="Normelan Whitening Wash Foam" data-ar-alt="غسول فوم نورميلان للتبييض"></div>
+            <div class="info">
+              <h4 data-en="Normelan Whitening Wash Foam" data-ar="غسول فوم نورميلان للتبييض">Normelan Whitening Wash Foam</h4>
+              <p class="u-price" data-en="Qty 1 · EGP 350" data-ar="الكمية 1 · 350 ج.م">Qty 1 · EGP 350</p>
+            </div>
+          </div>
+          <div class="citem">
+            <div class="thumb"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_26-01-25_11-13-14-265-scaled.png" alt=""
+                 data-en-alt="Normelan Under Eye Serum" data-ar-alt="كريم تحت العين من نورميلان"></div>
+            <div class="info">
+              <h4 data-en="Normelan Under Eye Serum" data-ar="كريم تحت العين من نورميلان">Normelan Under Eye Serum</h4>
+              <p class="u-price" data-en="Qty 1 · EGP 450" data-ar="الكمية 1 · 450 ج.م">Qty 1 · EGP 450</p>
+            </div>
+          </div>
+          <div class="sum-row"><span data-en="Subtotal" data-ar="الإجمالي الفرعي">Subtotal</span>
+            <span data-en="EGP 800" data-ar="800 ج.م">EGP 800</span></div>
+          <div class="sum-row"><span data-en="Delivery (Cairo)" data-ar="التوصيل (القاهرة)">Delivery (Cairo)</span>
+            <span data-en="EGP 50" data-ar="50 ج.م">EGP 50</span></div>
+          <div class="sum-row total"><span data-en="Total" data-ar="الإجمالي">Total</span>
+            <span data-en="EGP 850" data-ar="850 ج.م">EGP 850</span></div>
+        </div>
+        <p class="sum-note" data-en="Your courier calls before delivery. Orders ship within 2–4 working days."
+           data-ar="يتصل بك المندوب قبل التوصيل. تُشحن الطلبات خلال 2–4 أيام عمل.">Your courier calls before delivery. Orders ship within 2–4 working days.</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="g-band" aria-hidden="true">G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-value" data-en="International quality. Egyptian price." data-ar="جودة عالمية. بسعر مصري.">International quality. Egyptian price.</p>
+    <div class="foot-cols">
+      <div>
+        <h5 data-en="Shop" data-ar="المتجر">Shop</h5>
+        <a href="shop.html" data-en="All products" data-ar="كل المنتجات">All products</a>
+        <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+        <a href="line-inskin.html" data-en="InSkin — soon" data-ar="إن سكين — قريباً">InSkin — soon</a>
+        <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+      </div>
+      <div>
+        <h5 data-en="Help" data-ar="المساعدة">Help</h5>
+        <a href="contact.html" data-en="Delivery &amp; COD" data-ar="التوصيل والدفع عند الاستلام">Delivery &amp; COD</a>
+        <a href="contact.html" data-en="Returns policy" data-ar="سياسة الاسترجاع">Returns policy</a>
+        <a href="cart.html" data-en="Your cart" data-ar="سلة مشترياتك">Your cart</a>
+        <a href="checkout.html" data-en="Checkout" data-ar="إتمام الطلب">Checkout</a>
+      </div>
+      <div>
+        <h5 data-en="Company" data-ar="الشركة">Company</h5>
+        <a href="about.html" data-en="Our story" data-ar="قصتنا">Our story</a>
+        <a href="professional.html" data-en="For clinics &amp; doctors" data-ar="للعيادات والأطباء">For clinics &amp; doctors</a>
+        <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+      </div>
+      <div>
+        <h5 data-en="Contact" data-ar="التواصل">Contact</h5>
+        <a href="tel:02238753895" dir="ltr">02238753895</a>
+        <a href="mailto:care@green-pharmaceutical.com" dir="ltr">care@green-pharmaceutical.com</a>
+        <a href="contact.html" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span data-en="© 2026 Green Pharmaceutical" data-ar="© 2026 جرين فارماسوتيكال">© 2026 Green Pharmaceutical</span>
+      <span data-en="Privacy" data-ar="الخصوصية">Privacy</span>
+      <span data-en="Terms" data-ar="الشروط">Terms</span>
+      <span data-en="Cash on delivery · Paymob secure payment" data-ar="الدفع عند الاستلام · دفع آمن عبر باي موب">Cash on delivery · Paymob secure payment</span>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script>
+  // COD-first: the place-order label follows the selected payment method
+  var radios=document.querySelectorAll('input[name=pay]'),place=document.querySelector('.place .btn');
+  function payLabel(){
+    var cod=document.querySelector('input[name=pay]:checked').value==='cod';
+    place.setAttribute('data-en',cod?'Place order — pay on delivery':'Continue to Paymob');
+    place.setAttribute('data-ar',cod?'تأكيد الطلب — الدفع عند الاستلام':'المتابعة إلى باي موب');
+    place.textContent=(document.documentElement.lang==='ar')?place.getAttribute('data-ar'):place.getAttribute('data-en');
+  }
+  radios.forEach(function(r){r.addEventListener('change',payLabel);});
+</script>
+</body>
+</html>

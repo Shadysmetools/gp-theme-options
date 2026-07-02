@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"
+      data-title-en="Shop all products — Green Pharmaceutical"
+      data-title-ar="المتجر — جرين فارماسوتيكال">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop all products — Green Pharmaceutical</title>
+<!--
+  THEME OPTION 2 — "DEEP GREEN HOUSE" · Shop — the whole shelf
+  Full catalogue from audit/products.json (real names + EGP prices). Plinth cards on house green.
+  Filter chips (line + concern) are VISUAL ONLY in this mock — Shopify collection filters in build.
+  Orange budget on this page: one Bestseller tag.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="house.css">
+</head>
+<body>
+
+<div class="announce" data-en="Cash on delivery across Egypt" data-ar="الدفع عند الاستلام في جميع أنحاء مصر">Cash on delivery across Egypt</div>
+
+<header>
+  <div class="wrap header-row">
+    <!-- wordmark stand-in: replace with the CI SVG lockup in the theme build (the logo never translates) -->
+    <a class="wordmark" href="index.html" aria-label="Green Pharmaceutical — home"
+       data-en-aria="Green Pharmaceutical — home" data-ar-aria="جرين فارماسوتيكال — الصفحة الرئيسية">
+      <b>GREEN</b><span>PHARMACEUTICAL</span>
+    </a>
+    <div class="header-actions">
+      <button class="lang" id="langToggle" type="button" lang="ar" dir="rtl" aria-label="التبديل إلى العربية">عربي</button>
+      <a class="cart-link" href="cart.html" data-en="Cart (2)" data-ar="السلة (2)">Cart (2)</a>
+    </div>
+  </div>
+  <nav class="nav-strip" aria-label="Main" data-en-aria="Main" data-ar-aria="التنقل الرئيسي">
+    <div class="wrap">
+      <a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="shop.html" aria-current="page" data-en="Shop" data-ar="المتجر">Shop</a>
+      <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+      <a href="line-inskin.html" data-en="InSkin" data-ar="إن سكين">InSkin</a>
+      <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+      <a href="professional.html" data-en="Professional" data-ar="بروفيشنال">Professional</a>
+      <a href="about.html" data-en="About" data-ar="قصتنا">About</a>
+      <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="shop-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-en="The house shelf" data-ar="رف الدار">The house shelf</p>
+      <h1 data-en="All products." data-ar="كل المنتجات.">All products.</h1>
+      <p class="count" data-en="22 products · prices in EGP · cash on delivery"
+         data-ar="22 منتجاً · الأسعار بالجنيه المصري · الدفع عند الاستلام">22 products · prices in EGP · cash on delivery</p>
+    </div>
+  </section>
+
+  <!-- filter chips — visual only in this mock -->
+  <section class="filters" aria-label="Filters" data-en-aria="Filters" data-ar-aria="التصفية">
+    <div class="wrap">
+      <div class="chip-group">
+        <p class="chip-label" data-en="Line" data-ar="الخط">Line</p>
+        <div class="chip-row" role="group" data-chips>
+          <button class="chip" type="button" aria-pressed="true" data-en="All" data-ar="الكل">All</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Normelan" data-ar="نورميلان">Normelan</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="House classics" data-ar="كلاسيكيات الدار">House classics</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="InSkin — soon" data-ar="إن سكين — قريباً">InSkin — soon</button>
+        </div>
+      </div>
+      <div class="chip-group">
+        <p class="chip-label" data-en="Concern" data-ar="الاهتمام">Concern</p>
+        <div class="chip-row" role="group" data-chips>
+          <button class="chip" type="button" aria-pressed="true" data-en="Everything" data-ar="كل شيء">Everything</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Brightening" data-ar="تفتيح">Brightening</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Anti-ageing" data-ar="مكافحة التجاعيد">Anti-ageing</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Hydration" data-ar="ترطيب">Hydration</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Hair" data-ar="الشعر">Hair</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Body" data-ar="الجسم">Body</button>
+          <button class="chip" type="button" aria-pressed="false" data-en="Sun" data-ar="الحماية من الشمس">Sun</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid-sec" aria-label="Products" data-en-aria="Products" data-ar-aria="المنتجات">
+    <div class="wrap">
+      <div class="grid">
+        <a class="card" href="product.html">
+          <div class="plinth"><span class="tag" data-en="Bestseller" data-ar="الأكثر مبيعاً">Bestseller</span>
+            <img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/wash.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Whitening Wash Foam" data-ar="غسول فوم نورميلان للتبييض">Normelan Whitening Wash Foam</h4>
+          <p class="price" data-en="EGP 350" data-ar="350 ج.م">EGP 350</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/08/%D9%88%D9%88.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Advanced Cleanser" data-ar="غسول نورميلان">Normelan Advanced Cleanser</h4>
+          <p class="price" data-en="EGP 330" data-ar="330 ج.م">EGP 330</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_11-59-05-152.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Face Cream" data-ar="نورميلان كريم الوجه">Normelan Face Cream</h4>
+          <p class="price" data-en="EGP 475" data-ar="475 ج.م">EGP 475</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_26-01-25_11-13-14-265-scaled.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Under Eye Serum" data-ar="كريم تحت العين من نورميلان">Normelan Under Eye Serum</h4>
+          <p class="price" data-en="EGP 450" data-ar="450 ج.م">EGP 450</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/11/Picsart_25-05-07_12-05-30-975-2-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Anti Wrinkle Cream" data-ar="نورميلان كريم للخطوط الرفيعة">Normelan Anti Wrinkle Cream</h4>
+          <p class="price" data-en="EGP 405" data-ar="405 ج.م">EGP 405</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/01/Picsart_25-05-07_12-05-55-909-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Moisturizing Cream" data-ar="كريم نورميلان المرطب">Normelan Moisturizing Cream</h4>
+          <p class="price" data-en="EGP 445" data-ar="445 ج.م">EGP 445</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/11/Picsart_25-05-07_12-02-50-874-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Cica Cream" data-ar="نورميلان سيكا كريم">Cica Cream</h4>
+          <p class="price" data-en="EGP 290" data-ar="290 ج.م">EGP 290</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/11/Picsart_25-05-07_12-07-42-989-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Eye Lashes Advanced" data-ar="نورميلان ماسكرا الرموش">Normelan Eye Lashes Advanced</h4>
+          <p class="price" data-en="EGP 435" data-ar="435 ج.م">EGP 435</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/all-Sun-Screen.webp" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Sunscreen Cream Gel" data-ar="نورميلان واقي الشمس">Normelan Sunscreen Cream Gel</h4>
+          <p class="price" data-en="EGP 350" data-ar="350 ج.م">EGP 350</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-02-24-081-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Active Shampoo" data-ar="شامبو نورميلان">Normelan Active Shampoo</h4>
+          <p class="price" data-en="EGP 295" data-ar="295 ج.م">EGP 295</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-03-20-869-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Active Hair Serum" data-ar="نورميلان سيرم الشعر">Normelan Active Hair Serum</h4>
+          <p class="price" data-en="EGP 475" data-ar="475 ج.م">EGP 475</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-07-15-387-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Hair Mask" data-ar="ماسك الشعر من نورميلان">Normelan Hair Mask</h4>
+          <p class="price" data-en="EGP 315" data-ar="315 ج.م">EGP 315</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2025/07/Picsart_25-07-14_16-06-35-912.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Hair Growth Ampoules" data-ar="أمبولات نورميلان لنمو الشعر">Normelan Hair Growth Ampoules</h4>
+          <p class="price" data-en="EGP 600" data-ar="600 ج.م">EGP 600</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2026/04/%D9%85%D9%8A%D9%86%D9%88-%D9%85%D8%A7%D9%83%D8%B3.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Minomax Hair Solution" data-ar="نورميلان مينوماكس محلول للشعر">Normelan Minomax Hair Solution</h4>
+          <p class="price" data-en="EGP 295" data-ar="295 ج.م">EGP 295</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-09-06_14-13-44-560.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Sensitive Lotion" data-ar="لوشن نورميلان سينسيتيف">Normelan Sensitive Lotion</h4>
+          <p class="price" data-en="EGP 465" data-ar="465 ج.م">EGP 465</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_12-03-46-336-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Stretch Marks Lotion" data-ar="نورميلان لوشن لعلامات التمدد">Normelan Stretch Marks Lotion</h4>
+          <p class="price" data-en="EGP 435" data-ar="435 ج.م">EGP 435</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/body-50.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Normelan" data-ar="نورميلان">Normelan</p>
+          <h4 data-en="Normelan Body Lotion 50 ml" data-ar="لوشن نورميلان للجسم">Normelan Body Lotion 50 ml</h4>
+          <p class="price" data-en="EGP 525" data-ar="525 ج.م">EGP 525</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2026/06/%D8%A4%D9%87%D8%A4%D8%B4-scaled.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</p>
+          <h4 data-en="Green Secret Cica Aerosol 200ML" data-ar="جرين سيكريت سيكا أيروسول 200 مل">Green Secret Cica Aerosol 200ML</h4>
+          <p class="price" data-en="EGP 490" data-ar="490 ج.م">EGP 490</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/%D8%B3%D8%B3-1.png" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="House classics" data-ar="كلاسيكيات الدار">House classics</p>
+          <h4 data-en="Salizac Lotion" data-ar="ساليزاك لوشن">Salizac Lotion</h4>
+          <p class="price" data-en="EGP 320" data-ar="320 ج.م">EGP 320</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_12-00-10-460-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="House classics" data-ar="كلاسيكيات الدار">House classics</p>
+          <h4 data-en="Retifill Cream" data-ar="كريم ريتيفيل">Retifill Cream</h4>
+          <p class="price" data-en="EGP 440" data-ar="440 ج.م">EGP 440</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2019/09/Picsart_25-05-07_12-05-04-886-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="House classics" data-ar="كلاسيكيات الدار">House classics</p>
+          <h4 data-en="Oilysal Face Lotion" data-ar="اويليسال لوشن">Oilysal Face Lotion</h4>
+          <p class="price" data-en="EGP 400" data-ar="400 ج.م">EGP 400</p>
+        </a>
+        <a class="card" href="product.html">
+          <div class="plinth"><img src="https://green-pharmaceutical.com/wp-content/uploads/2024/01/Picsart_25-05-07_12-04-27-839-scaled.jpg" alt="" loading="lazy"></div>
+          <p class="line-tag" data-en="House classics" data-ar="كلاسيكيات الدار">House classics</p>
+          <h4 data-en="Scarvio Cream" data-ar="كريم سكارفيو">Scarvio Cream</h4>
+          <p class="price" data-en="EGP 260" data-ar="260 ج.م">EGP 260</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="g-band" aria-hidden="true">G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G&nbsp;&nbsp;G</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-value" data-en="International quality. Egyptian price." data-ar="جودة عالمية. بسعر مصري.">International quality. Egyptian price.</p>
+    <div class="foot-cols">
+      <div>
+        <h5 data-en="Shop" data-ar="المتجر">Shop</h5>
+        <a href="shop.html" data-en="All products" data-ar="كل المنتجات">All products</a>
+        <a href="line-normelan.html" data-en="Normelan" data-ar="نورميلان">Normelan</a>
+        <a href="line-inskin.html" data-en="InSkin — soon" data-ar="إن سكين — قريباً">InSkin — soon</a>
+        <a href="line-greensecret.html" data-en="Green Secret" data-ar="جرين سيكريت">Green Secret</a>
+      </div>
+      <div>
+        <h5 data-en="Help" data-ar="المساعدة">Help</h5>
+        <a href="contact.html" data-en="Delivery &amp; COD" data-ar="التوصيل والدفع عند الاستلام">Delivery &amp; COD</a>
+        <a href="contact.html" data-en="Returns policy" data-ar="سياسة الاسترجاع">Returns policy</a>
+        <a href="cart.html" data-en="Your cart" data-ar="سلة مشترياتك">Your cart</a>
+        <a href="checkout.html" data-en="Checkout" data-ar="إتمام الطلب">Checkout</a>
+      </div>
+      <div>
+        <h5 data-en="Company" data-ar="الشركة">Company</h5>
+        <a href="about.html" data-en="Our story" data-ar="قصتنا">Our story</a>
+        <a href="professional.html" data-en="For clinics &amp; doctors" data-ar="للعيادات والأطباء">For clinics &amp; doctors</a>
+        <a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+      </div>
+      <div>
+        <h5 data-en="Contact" data-ar="التواصل">Contact</h5>
+        <a href="tel:02238753895" dir="ltr">02238753895</a>
+        <a href="mailto:care@green-pharmaceutical.com" dir="ltr">care@green-pharmaceutical.com</a>
+        <a href="contact.html" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span data-en="© 2026 Green Pharmaceutical" data-ar="© 2026 جرين فارماسوتيكال">© 2026 Green Pharmaceutical</span>
+      <span data-en="Privacy" data-ar="الخصوصية">Privacy</span>
+      <span data-en="Terms" data-ar="الشروط">Terms</span>
+      <span data-en="Cash on delivery · Paymob secure payment" data-ar="الدفع عند الاستلام · دفع آمن عبر باي موب">Cash on delivery · Paymob secure payment</span>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script>
+  // chips: visual state only (no filtering in the mock)
+  document.querySelectorAll('[data-chips]').forEach(function(group){
+    group.addEventListener('click',function(e){
+      var b=e.target.closest('.chip');if(!b)return;
+      group.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+    });
+  });
+</script>
+</body>
+</html>
