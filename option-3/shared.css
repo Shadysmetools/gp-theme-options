@@ -14,6 +14,9 @@
   --green-24:rgba(0,90,49,.24);
   --ink-08:rgba(22,22,22,.08); --ink-55:rgba(22,22,22,.62);
   --w-60:rgba(255,255,255,.6); --w-80:rgba(255,255,255,.8);
+  /* silver — InSkin line only (client request): metallic finish echoing the IN-SKIN/EXOSOME boxes */
+  --silver:#c7cad2; --silver-hi:#eef1f5; --silver-lo:#a6abb6; --silver-edge:#9298a6;
+  --silver-sheen:rgba(150,140,182,.16); --silver-ink-70:rgba(22,22,22,.7);
   --disp:'Abril Fatface',serif; --body:'Manrope',sans-serif; --ar:'IBM Plex Sans Arabic',sans-serif;
   --pad:20px; --radius:16px;
 }
@@ -48,9 +51,8 @@ button,input,select,textarea{font:inherit;color:inherit}
   background:none;border:none;color:var(--ink);cursor:pointer;border-radius:10px;
   transition:background-color .18s ease}
 .iconbtn:hover{background:var(--green-08)}
-.wordmark{font-weight:800;letter-spacing:.30em;font-size:.8125rem;line-height:1.35;text-align:center;
-  text-transform:uppercase;color:var(--green)}
-.wordmark small{display:block;font-size:.47rem;letter-spacing:.42em;font-weight:700;color:var(--ink)}
+.wordmark{display:inline-flex;align-items:center;line-height:0}
+.brand-logo{display:block;height:27px;width:auto}
 button.lang{font-family:var(--ar);font-weight:700;font-size:.875rem;min-width:44px;height:44px;
   padding:0 12px;display:inline-flex;align-items:center;justify-content:center;color:var(--green);
   background:none;border:none;cursor:pointer;border-radius:10px;transition:background-color .18s ease}
@@ -136,10 +138,15 @@ a.line-card:hover{box-shadow:0 10px 26px rgba(22,22,22,.14);transform:translateY
 .line-normelan p{color:var(--ink-55)}
 .line-normelan .l-cta{color:var(--green)}
 .line-normelan .badge{background:var(--green);color:var(--white)}
-.line-inskin{background:var(--ink);color:var(--white)}
-.line-inskin p{color:rgba(255,255,255,.78)}
+.line-inskin{
+  background:linear-gradient(135deg,var(--silver-sheen),transparent 55%),
+    linear-gradient(160deg,var(--silver-hi) 0%,var(--silver) 45%,var(--silver-lo) 82%,var(--silver-hi) 100%);
+  color:var(--ink);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 0 0 1px rgba(255,255,255,.38),
+    inset 0 -16px 30px rgba(146,152,166,.30)}
+.line-inskin p{color:var(--silver-ink-70)}
 .line-inskin .badge{background:var(--orange);color:var(--ink)}
-.line-inskin .l-cta{color:var(--white)}
+.line-inskin .l-cta{color:var(--ink)}
 .line-gsecret{background:var(--green-08)}
 .line-gsecret .l-name b{color:var(--ink)}
 .line-gsecret p{color:var(--ink-55)}
@@ -152,9 +159,9 @@ a.line-card:hover{box-shadow:0 10px 26px rgba(22,22,22,.14);transform:translateY
 
 /* ── notify form (InSkin) ── */
 .notify{display:flex;gap:8px;margin-top:4px}
-.notify input{flex:1 1 0px;width:0;min-width:0;min-height:46px;border-radius:999px;border:1px solid rgba(255,255,255,.35);
-  background:rgba(255,255,255,.06);color:var(--white);padding:0 16px;font-size:.84rem}
-.notify input::placeholder{color:rgba(255,255,255,.55)}
+.notify input{flex:1 1 0px;width:0;min-width:0;min-height:46px;border-radius:999px;border:1.5px solid rgba(22,22,22,.28);
+  background:rgba(255,255,255,.6);color:var(--ink);padding:0 16px;font-size:.84rem}
+.notify input::placeholder{color:rgba(22,22,22,.5)}
 .notify .btn{min-height:46px;padding:0 18px;font-size:.84rem}
 
 /* ── product cards ── */
@@ -382,16 +389,18 @@ legend{font-size:1rem;font-weight:800;margin-bottom:14px;padding:0}
 .oline .nm{font-weight:600}
 
 /* ── ink hero (InSkin coming soon) ── */
-.ink-wrap{background:var(--ink);color:var(--white)}
-.ink-wrap .headline{color:var(--white)}
-.ink-wrap .lead{color:var(--w-80)}
+.ink-wrap{background:linear-gradient(135deg,var(--silver-sheen),transparent 60%),
+    linear-gradient(165deg,var(--silver-hi) 0%,var(--silver) 48%,var(--silver-lo) 100%);
+  color:var(--ink)}
+.ink-wrap .headline{color:var(--ink)}
+.ink-wrap .lead{color:var(--silver-ink-70)}
+.ink-wrap .expect li{color:var(--silver-ink-70)}
 .expect{display:grid;gap:12px;margin-top:24px}
 .expect li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-size:.875rem;font-weight:600;color:var(--w-80)}
 
 /* ── footer ── */
 footer{background:var(--ink);color:var(--white);padding:44px 0 30px;margin-top:14px}
-.foot-mark{color:var(--white)}
-.foot-mark small{color:var(--w-60)}
+.foot-mark .brand-logo{height:30px}
 .foot-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:30px 0}
 .foot-cols h4{font-size:.6875rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:12px}
 .foot-cols a{display:block;font-size:.84rem;color:var(--w-80);padding:6px 0;transition:color .18s ease}
